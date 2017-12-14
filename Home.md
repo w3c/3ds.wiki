@@ -13,3 +13,7 @@ Following discussion within the Web Payments WG at TPAC 2017, this is expected t
 * flow diagrams
 * use cases
 * indicators of relevant markets
+
+# Resources 
+
+* [Gildas initial work on flows](https://github.com/lyra-labs/poc-w3c-webpayments/wiki/3DSecure-and-PRAPI)
