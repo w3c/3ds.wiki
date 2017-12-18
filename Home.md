@@ -3,16 +3,9 @@ Following discussion within the Web Payments WG at TPAC 2017, this is expected t
 # Initial call
 * TENTATIVE: Tuesday, 9 January, 10:00 ET
 
-# Notes
+# Mission Statement
 
-## Initial mission topics
-* goals
-* problem statements
-* benefits of connecting with PR API
-* scope of task force
-* flow diagrams
-* use cases
-* indicators of relevant markets
+* Coming soon!
 
 # Resources 
 
