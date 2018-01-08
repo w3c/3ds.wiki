@@ -43,7 +43,7 @@ Each flow begins with the user pushing the “buy button” on the merchant site
 
 ## See Also
 
-* [Gildas initial work on flows](https://github.com/lyra-labs/poc-w3c-webpayments/wiki/3DSecure-and-PRAPI)
+* [Gildas Le Louarn initial work on flows](https://github.com/lyra-labs/poc-w3c-webpayments/wiki/3DSecure-and-PRAPI)
 
 # Goals
 
