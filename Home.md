@@ -56,5 +56,19 @@ Each flow begins with the user pushing the “buy button” on the merchant site
 * **Payment Systems/Payment Networks** benefit from broader adoption of 3DS 2 solutions may help reduce fraud.
 * **Issuers** may benefit from the reduced fraud and higher approval rate due to broader adoption of 3DS 2 solutions.
 
+# Scope
+
+* The task force focuses on the secure communication of a 3DS 2 payload and consistent user experience.
+* Deliverables of the task force:
+   * May be designed to apply across a range of payment methods (including non-card payment methods).
+   * Should not be designed to favor any particular network.
+* The task force does not define
+   * A new 3DS format.
+   * A protocol for payment handlers to communicate with a DS or ACS.
+   * A (back end) protocol between merchants and gateways.
+* The task force may discuss how merchants express an ability, preference, or requirement to accept 3DS 2 payments.
+* The task force may explore opportunities for browser functionality that can enhance the 3DS experience such as native UI handing and cryptography.
+
+
 # Initial call
 * [SCHEDULED](https://lists.w3.org/Archives/Public/public-payments-wg/2017Dec/0023.html): 11 January 2018, 10:00 ET
