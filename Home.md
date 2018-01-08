@@ -47,6 +47,3 @@ Each flow begins with the user pushing the “buy button” on the merchant site
 
 # Initial call
 * [SCHEDULED](https://lists.w3.org/Archives/Public/public-payments-wg/2017Dec/0023.html): 11 January 2018, 10:00 ET
-
-# Resources 
-
