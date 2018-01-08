@@ -17,9 +17,28 @@ However, current ecosystem limitations raise obstacles to adoption:
 * Merchants need to integrate custom code and specialized UX elements; this integration can be complex.
 * Users may be required to authenticate multiple times, adding friction to checkout.
 
+# Flows
+
+In order to understand the opportunity envisioned by this task force, it is useful to have a high-level view of potential 3DS 2.x flows expressed from the perspective of Payment Request API.
+
+Each flow begins with the user pushing the “buy button” on the merchant site, causing the browser to display matching payment apps.
+
+## Flow 1: Third Party Payment App acts as 3DS requestor.
+
+* The user selects a third party payment app that supports EMV 3-D Secure.  
+* When launched, the payment app invokes the 3DS 2.x flow.
+* The ACS (Access Control Server) responds to the payment app:
+  * In a majority of cases, it is expected that no user authentication will be required. In this case, the ACS sends the payment app an “Authentication Value” (AV), which is returned to the merchant in the response of the Payment Request API.
+  * When card holder authentication/challenge is required, the ACS requests that the payment app authenticate the user. The payment app invokes user interface to authentication the user. There may be multiple ways to authenticate the user.  For example, the ACS might send a one-time-password (OTP) to the user’s phone, which the user enters into the 3DS challenge UI within the payment app, which then returns it to the ACS. If satisfied, the ACS sends the Authentication Value to the payment app.
+* The Authentication Value is returned to the merchant in the response of the Payment Request API.
+
+
+## See Also
+
+* [Gildas initial work on flows](https://github.com/lyra-labs/poc-w3c-webpayments/wiki/3DSecure-and-PRAPI)
+
 # Initial call
 * [SCHEDULED](https://lists.w3.org/Archives/Public/public-payments-wg/2017Dec/0023.html): 11 January 2018, 10:00 ET
 
 # Resources 
 
-* [Gildas initial work on flows](https://github.com/lyra-labs/poc-w3c-webpayments/wiki/3DSecure-and-PRAPI)
