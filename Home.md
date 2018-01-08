@@ -31,17 +31,17 @@ Each flow begins with the user pushing the “buy button” on the merchant site
 * When launched, the payment app invokes the 3DS 2.x flow.
 * The ACS (Access Control Server) responds to the payment app:
   * In a majority of cases, it is expected that no user authentication will be required. In this case, the ACS sends the payment app an “Authentication Value” (AV), which is returned to the merchant in the Payment Request API response.
-  * When card holder authentication/challenge is required, the ACS requests that the payment app authenticate the user. The payment app invokes user interface to authentication the user. There may be multiple ways to authenticate the user.  For example, the ACS might send a one-time-password (OTP) to the user’s phone, which the user enters into the 3DS challenge UI within the payment app, which then returns it to the ACS. If satisfied, the ACS sends the Authentication Value to the payment app.
-* The Authentication Value is returned to the merchant in the response of the Payment Request API.
+  * When card holder authentication/challenge is required, the ACS requests that the payment app authenticate the user. The payment app invokes user interface to authenticate the user. There may be multiple ways to authenticate the user.  For example, the ACS might send a one-time-password (OTP) to the user’s phone, which the user enters into the 3DS challenge UI within the payment app, which then returns it to the ACS. If satisfied, the ACS sends the Authentication Value to the payment app.
+* The Authentication Value is returned to the merchant in the Payment Request API response.
 
 ## Flow 2: Browser, as provider of payment credential, acts as 3DS 2.x requestor
 
 * The user chooses a credit card stored in the browser.
-* The browser initiates the call to a Directory Server (Directory Server), which inturn routes the call to ACS.
-* An ACS sends a response to the browser:
-   * When no authentication is required, the ACS sends an Authentication Value to the browser. The Authentication Value is returned to the merchant in the response of the Payment Request API.
+* The browser initiates the call to a Directory Server (Directory Server), which in turn routes the call to an ACS.
+* The ACS sends a response to the browser:
+   * When no authentication is required, the ACS sends an Authentication Value to the browser. The Authentication Value is returned to the merchant in the Payment Request API response.
    * When card holder authentication/challenge is required, the ACS requests that the browser authenticate the user. The browser invokes user interface to authenticate the user; the user interface may be part of the browser or another application.  There may be multiple ways to authenticate the user.  For example, the ACS might send a one-time-password (OTP) to the user’s phone, which the user enters into the 3DS challenge UI, which returns it to the ACS. If satisfied, the ACS sends the Authentication Value to the browser.
-* The Authentication Value is returned to the merchant in the response of the Payment Request API.
+* The Authentication Value is returned to the merchant in the Payment Request API response.
 
 ## See Also
 
@@ -49,18 +49,18 @@ Each flow begins with the user pushing the “buy button” on the merchant site
 
 # Goals
 
-* **Scale**. Support the scalable adoption of 3DS 2 by having the browser and/or payment apps manage interactions with 3DS servers rather than merchants having to do so. Because there are so many more merchants than browser or payment app providers, this means that fewer parties need to manage the 3DS server interactions, making it easier to scale 3DS 2 deployment.
+* **Scale**. Support the scalable adoption of 3DS 2.x by having the browser and/or payment apps manage interactions with 3DS servers rather than merchants having to do so. Because there are so many more merchants than browser or payment app providers, this means that fewer parties need to manage the 3DS server interactions, making it easier to scale 3DS 2.x deployment.
 * **User experience**. Improve the user experience by optimizing the timing of strong authentication within the payment app.
 
 # Who Benefits from this Effort
 * **Consumers** benefit from reduced fraud and improved user experience. Authentication and selection of payment instrument can happen in a single experience rather than split up into disjoint interactions. 
-* **Merchants** benefit from reduced fraud, higher approval rate, lower software development costs, and other benefits. It should also be easier for merchants and PSPs to work together by reducing the friction of communicating 3DS 2 data.
-* **Payment Systems/Payment Networks** benefit from broader adoption of 3DS 2 solutions may help reduce fraud.
-* **Issuers** may benefit from the reduced fraud and higher approval rate due to broader adoption of 3DS 2 solutions.
+* **Merchants** benefit from reduced fraud, higher approval rate, lower software development costs, and other benefits. It should also be easier for merchants and PSPs to work together by reducing the friction of communicating 3DS 2.x data.
+* **Payment Systems/Payment Networks** benefit from broader adoption of 3DS 2.x solutions may help reduce fraud.
+* **Issuers** may benefit from the reduced fraud and higher approval rate due to broader adoption of 3DS 2.x solutions.
 
 # Scope
 
-* The task force focuses on the secure communication of a 3DS 2 payload and consistent user experience.
+* The task force focuses on the secure communication of a 3DS 2.x payload and consistent user experience.
 * Deliverables of the task force:
    * May be designed to apply across a range of payment methods (including non-card payment methods).
    * Should not be designed to favor any particular network.
@@ -68,7 +68,7 @@ Each flow begins with the user pushing the “buy button” on the merchant site
    * A new 3DS format.
    * A protocol for payment handlers to communicate with a DS or ACS.
    * A (back end) protocol between merchants and gateways.
-* The task force may discuss how merchants express an ability, preference, or requirement to accept 3DS 2 payments.
+* The task force may discuss how merchants express an ability, preference, or requirement to accept 3DS 2.x payments.
 * The task force may explore opportunities for browser functionality that can enhance the 3DS experience such as native UI handing and cryptography.
 
 # Deliverables 
@@ -96,11 +96,11 @@ Where authentication is initiated in the context of a Web page, it is expected t
 
 ## With this approach, would merchants still have business relationships with PSPs?
 
-Yes. We expect merchants will still have business relationships with PSPs and need to manage back-end integration. This task force seeks to make it easier for merchants and PSPs to work together by reducing the friction of communicating 3DS 2.0 data on the Web.
+Yes. We expect merchants will still have business relationships with PSPs and need to manage back-end integration. This task force seeks to make it easier for merchants and PSPs to work together by reducing the friction of communicating 3DS 2.x data on the Web.
 
-## Could a 3DS 2 flow eliminate some UX friction?
+## Could a 3DS 2.x flow eliminate some UX friction?
 
-We hope. Current implementations of the W3C Basic Card payment method prompt users to enter their CVV (or similar) codes as part of authentication. It is possible that 3DS 2 flows could enable superior customer authentication without the need to prompt users. This is a topic for discussion by the task force.
+We hope. Current implementations of the W3C Basic Card payment method prompt users to enter their CVV (or similar) codes as part of authentication. It is possible that 3DS 2.x flows could enable superior customer authentication without the need to prompt users. This is a topic for discussion by the task force.
 
 # Initial call
 * [SCHEDULED](https://lists.w3.org/Archives/Public/public-payments-wg/2017Dec/0023.html): 11 January 2018, 10:00 ET
