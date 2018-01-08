@@ -32,6 +32,14 @@ Each flow begins with the user pushing the “buy button” on the merchant site
   * When card holder authentication/challenge is required, the ACS requests that the payment app authenticate the user. The payment app invokes user interface to authentication the user. There may be multiple ways to authenticate the user.  For example, the ACS might send a one-time-password (OTP) to the user’s phone, which the user enters into the 3DS challenge UI within the payment app, which then returns it to the ACS. If satisfied, the ACS sends the Authentication Value to the payment app.
 * The Authentication Value is returned to the merchant in the response of the Payment Request API.
 
+## Flow 2: Browser, as provider of payment credential, acts as 3DS 2.x requestor
+
+* The user chooses a credit card stored in the browser.
+* The browser initiates the call to a Directory Server (Directory Server), which inturn routes the call to ACS.
+* An ACS sends a response to the browser:
+   * When no authentication is required, the ACS sends an Authentication Value to the browser. The Authentication Value is returned to the merchant in the response of the Payment Request API.
+   * When card holder authentication/challenge is required, the ACS requests that the browser authenticate the user. The browser invokes user interface to authenticate the user; the user interface may be part of the browser or another application.  There may be multiple ways to authenticate the user.  For example, the ACS might send a one-time-password (OTP) to the user’s phone, which the user enters into the 3DS challenge UI, which returns it to the ACS. If satisfied, the ACS sends the Authentication Value to the browser.
+* The Authentication Value is returned to the merchant in the response of the Payment Request API.
 
 ## See Also
 
