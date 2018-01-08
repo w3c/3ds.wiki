@@ -12,7 +12,7 @@ There are several reasons a merchant may wish to support 3DS 2.x, including (but
 
 * To reduce CNP-related fraud.
 * To increase approval rates.
-* It is required by Central Bank mandate (e.g., in India)
+* It is required by Central Bank mandate (e.g., in India).
 
 However, current ecosystem limitations raise obstacles to adoption:
 
