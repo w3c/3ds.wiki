@@ -104,6 +104,3 @@ Yes. We expect merchants will still have business relationships with PSPs and ne
 ## Could a 3DS 2.x flow eliminate some UX friction?
 
 We hope. Current implementations of the W3C Basic Card payment method prompt users to enter their CVV (or similar) codes as part of authentication. It is possible that 3DS 2.x flows could enable superior customer authentication without the need to prompt users. This is a topic for discussion by the task force.
-
-# Initial call
-* [SCHEDULED](https://lists.w3.org/Archives/Public/public-payments-wg/2017Dec/0023.html): 11 January 2018, 10:00 ET
