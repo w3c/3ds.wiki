@@ -73,7 +73,15 @@ Each flow begins with the user pushing the “buy button” on the merchant site
 
 # Deliverables 
 
-* 
+At a high level, the task force expects to specify how to use Payment Request API and related technologies to fulfill 3DS requirements. This may involve:
+
+* Definition of a “module”:
+   * through which merchants indicate an ability, preference, or requirement for payment via 3DS;
+   * that integrates with EMVCo 3DS data requirements; and
+   * that may be used with multiple payment methods (including tokenized card payments).
+* Code examples illustrating use of the module
+* @@A prototype implementation?@@ To be confirmed!
+
 
 # Initial call
 * [SCHEDULED](https://lists.w3.org/Archives/Public/public-payments-wg/2017Dec/0023.html): 11 January 2018, 10:00 ET
