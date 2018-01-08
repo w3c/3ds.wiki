@@ -45,5 +45,11 @@ Each flow begins with the user pushing the “buy button” on the merchant site
 
 * [Gildas initial work on flows](https://github.com/lyra-labs/poc-w3c-webpayments/wiki/3DSecure-and-PRAPI)
 
+# Goals
+
+* **Scale**. Support the scalable adoption of 3DS 2 by having the browser and/or payment apps manage interactions with 3DS servers rather than merchants having to do so. Because there are so many more merchants than browser or payment app providers, this means that fewer parties need to manage the 3DS server interactions, making it easier to scale 3DS 2 deployment.
+* **User experience**. Improve the user experience by optimizing the timing of strong authentication within the payment app.
+
+
 # Initial call
 * [SCHEDULED](https://lists.w3.org/Archives/Public/public-payments-wg/2017Dec/0023.html): 11 January 2018, 10:00 ET
