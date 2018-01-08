@@ -51,10 +51,10 @@ Each flow begins with the user pushing the “buy button” on the merchant site
 * **User experience**. Improve the user experience by optimizing the timing of strong authentication within the payment app.
 
 # Who Benefits from this Effort
-* Consumers benefit from reduced fraud and improved user experience. Authentication and selection of payment instrument can happen in a single experience rather than split up into disjoint interactions. 
-* Merchants benefit from reduced fraud, higher approval rate, lower software development costs, and other benefits. It should also be easier for merchants and PSPs to work together by reducing the friction of communicating 3DS 2 data.
-* Payment Systems/Payment Networks benefit from broader adoption of 3DS 2 solutions may help reduce fraud.
-* Issuers may benefit from the reduced fraud and higher approval rate due to broader adoption of 3DS 2 solutions.
+* **Consumers** benefit from reduced fraud and improved user experience. Authentication and selection of payment instrument can happen in a single experience rather than split up into disjoint interactions. 
+* **Merchants** benefit from reduced fraud, higher approval rate, lower software development costs, and other benefits. It should also be easier for merchants and PSPs to work together by reducing the friction of communicating 3DS 2 data.
+* **Payment Systems/Payment Networks** benefit from broader adoption of 3DS 2 solutions may help reduce fraud.
+* **Issuers** may benefit from the reduced fraud and higher approval rate due to broader adoption of 3DS 2 solutions.
 
 # Initial call
 * [SCHEDULED](https://lists.w3.org/Archives/Public/public-payments-wg/2017Dec/0023.html): 11 January 2018, 10:00 ET
