@@ -5,8 +5,7 @@ This is the home of the 3DS2 task force of the W3C Web Payments Working Group.
 The mission of the 3DS2 task force is to make it easier for merchants to support EMV® 3D Secure authorization through Payment Request API.
 
 See:
-* [11 January 2018 agenda](https://github.com/w3c/3ds/wiki/Agenda-20180111)
-* [Meeting logistics](https://github.com/w3c/3ds/wiki/Meetings)
+* [11 January 2018 agenda](https://github.com/w3c/3ds/wiki/Agenda-20180111) ([Meeting logistics](https://github.com/w3c/3ds/wiki/Meetings))
 
 # Problem Statement
 
