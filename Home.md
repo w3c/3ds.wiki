@@ -30,7 +30,7 @@ Each flow begins with the user pushing the “buy button” on the merchant site
 * The user selects a third party payment app that supports EMV 3-D Secure.  
 * When launched, the payment app invokes the 3DS 2.x flow.
 * The ACS (Access Control Server) responds to the payment app:
-  * In a majority of cases, it is expected that no user authentication will be required. In this case, the ACS sends the payment app an “Authentication Value” (AV), which is returned to the merchant in the response of the Payment Request API.
+  * In a majority of cases, it is expected that no user authentication will be required. In this case, the ACS sends the payment app an “Authentication Value” (AV), which is returned to the merchant in the Payment Request API response.
   * When card holder authentication/challenge is required, the ACS requests that the payment app authenticate the user. The payment app invokes user interface to authentication the user. There may be multiple ways to authenticate the user.  For example, the ACS might send a one-time-password (OTP) to the user’s phone, which the user enters into the 3DS challenge UI within the payment app, which then returns it to the ACS. If satisfied, the ACS sends the Authentication Value to the payment app.
 * The Authentication Value is returned to the merchant in the response of the Payment Request API.
 
