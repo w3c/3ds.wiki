@@ -11,6 +11,7 @@ There are several reasons a merchant may wish to support 3DS 2, including (but n
 * To reduce CNP-related fraud.
 * To increase approval rates.
 * It is required by Central Bank mandate (e.g., in India)
+
 However, current ecosystem limitations raise obstacles to adoption:
 
 * Merchants need to integrate custom code and specialized UX elements; this integration can be complex.
