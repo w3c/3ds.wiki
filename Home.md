@@ -1,3 +1,5 @@
+This is the home of the 3DS2 task force of the W3C Web Payments Working Group.
+
 **STATUS**: This is a draft. Questions? Ian Jacobs ij@w3.org or Manash Bhattacharjee.
 
 The mission of the 3DS2 task force is to make it easier for merchants to support EMV® 3D Secure authorization through Payment Request API.
@@ -69,6 +71,9 @@ Each flow begins with the user pushing the “buy button” on the merchant site
 * The task force may discuss how merchants express an ability, preference, or requirement to accept 3DS 2 payments.
 * The task force may explore opportunities for browser functionality that can enhance the 3DS experience such as native UI handing and cryptography.
 
+# Deliverables 
+
+* 
 
 # Initial call
 * [SCHEDULED](https://lists.w3.org/Archives/Public/public-payments-wg/2017Dec/0023.html): 11 January 2018, 10:00 ET
