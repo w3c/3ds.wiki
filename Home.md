@@ -6,7 +6,7 @@ The mission of the 3DS2 task force is to make it easier for merchants to support
 
 EMV 3-D Secure is a messaging protocol developed by EMVCo to enable users to authenticate themselves with their card issuer when making card-not-present (CNP) e-commerce purchases. It is designed to prevent unauthorized CNP transactions and to protect the payment ecosystem from CNP-related fraud.
 
-There are several reasons a merchant may wish to support 3DS 2, including (but not limited to):
+There are several reasons a merchant may wish to support 3DS 2.x, including (but not limited to):
 
 * To reduce CNP-related fraud.
 * To increase approval rates.
