@@ -82,6 +82,25 @@ At a high level, the task force expects to specify how to use Payment Request AP
 * Code examples illustrating use of the module
 * @@A prototype implementation?@@ To be confirmed!
 
+# FAQ
+
+## What is the relationship to EMVCo?
+
+This task force was launched to foster collaboration between the W3C Web Payments Working Group and participants of EMVCo. The deliverables of this task force are expected to reflect the consensus of both organizations.
+
+## What is the relationship to W3C Web Authentication?
+
+Beyond reducing merchant PCI DSS scope, there is some interest in fostering strong authentication to achieve transaction approval rates on the Web similar to "card present rates.”
+
+Where authentication is initiated in the context of a Web page, it is expected that, once a W3C Recommendation, the Web Authentication specification could fulfill 3DS requirements.
+
+## With this approach, would merchants still have business relationships with PSPs?
+
+Yes. We expect merchants will still have business relationships with PSPs and need to manage back-end integration. This task force seeks to make it easier for merchants and PSPs to work together by reducing the friction of communicating 3DS 2.0 data on the Web.
+
+## Could a 3DS 2 flow eliminate some UX friction?
+
+We hope. Current implementations of the W3C Basic Card payment method prompt users to enter their CVV (or similar) codes as part of authentication. It is possible that 3DS 2 flows could enable superior customer authentication without the need to prompt users. This is a topic for discussion by the task force.
 
 # Initial call
 * [SCHEDULED](https://lists.w3.org/Archives/Public/public-payments-wg/2017Dec/0023.html): 11 January 2018, 10:00 ET
