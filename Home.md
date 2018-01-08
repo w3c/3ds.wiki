@@ -23,7 +23,7 @@ In order to understand the opportunity envisioned by this task force, it is usef
 
 Each flow begins with the user pushing the “buy button” on the merchant site, causing the browser to display matching payment apps.
 
-## Flow 1: Third Party Payment App acts as 3DS 2.x requestor.
+## Flow 1: Third Party Payment App acts as 3DS 2.x requestor
 
 * The user selects a third party payment app that supports EMV 3-D Secure.  
 * When launched, the payment app invokes the 3DS 2.x flow.
