@@ -23,7 +23,7 @@ However, current ecosystem limitations raise obstacles to adoption:
 
 In order to understand the opportunity envisioned by this task force, it is useful to have a high-level view of potential 3DS 2.x flows expressed from the perspective of Payment Request API.
 
-Each flow begins with the user pushing the “buy button” on the merchant site, causing the browser to display matching payment apps.
+Each flow begins with the user pushing the “buy button” on the merchant site, causing the browser to display matching payment apps for user selection.
 
 ## Flow 1: Third Party Payment App acts as 3DS 2.x requestor
 
