@@ -87,6 +87,10 @@ At a high level, the task force expects to specify how to use Payment Request AP
 
 # FAQ
 
+## Do merchants determine when to invoke the 3DS 2.x flow?
+
+Yes. @@more on options
+
 ## What is the relationship to EMVCo?
 
 This task force was launched to foster collaboration between the W3C Web Payments Working Group and participants of EMVCo. The deliverables of this task force are expected to reflect the consensus of both organizations.
