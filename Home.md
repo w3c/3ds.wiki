@@ -89,7 +89,12 @@ At a high level, the task force expects to specify how to use Payment Request AP
 
 ## Do merchants determine when to invoke the 3DS 2.x flow?
 
-Yes. We are likely to look at different merchant preferences: ability to accept 3DS, preference to accept, or requirement for payment via 3DS;
+Yes. We anticipate merchants will want to express a variety of needs, such as:
+* I can accept 3DS 2.x flow
+* I prefer 3DS 2.x flow
+* I require a 3DS 2.x flow
+
+We do not yet know how the merchant will express those needs.
 
 ## What is the relationship to EMVCo?
 
