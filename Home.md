@@ -104,7 +104,7 @@ This task force was launched to foster collaboration between the W3C Web Payment
 
 Beyond reducing merchant PCI DSS scope, there is some interest in fostering strong authentication to achieve transaction approval rates on the Web similar to "card present rates.”
 
-Where authentication is initiated in the context of a Web page, it is expected that, once a W3C Recommendation, the Web Authentication specification could fulfill 3DS requirements.
+Where authentication is initiated in the context of a Web page, it is expected that, once a W3C Recommendation, the [Web Authentication API](https://www.w3.org/TR/webauthn/) could fulfill 3DS requirements.
 
 ## With this approach, would merchants still have business relationships with PSPs?
 
