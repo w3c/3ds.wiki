@@ -54,7 +54,7 @@ Each flow begins with the user pushing the “buy button” on the merchant site
 
 # Who Benefits from this Effort
 * **Consumers** benefit from reduced fraud and improved user experience. Authentication and selection of payment instrument can happen in a single experience rather than split up into disjoint interactions. 
-* **Merchants** benefit from reduced fraud, higher approval rate, lower software development costs, and other benefits. It should also be easier for merchants and PSPs to work together by reducing the friction of communicating 3DS 2.x data.
+* **Merchants** benefit from reduced fraud, higher approval rates, lower software development costs, and other benefits. It should also be easier for merchants and PSPs to work together by reducing the friction of communicating 3DS 2.x data.
 * **Payment Systems/Payment Networks** benefit from broader adoption of 3DS 2.x solutions may help reduce fraud.
 * **Issuers** may benefit from the reduced fraud and higher approval rate due to broader adoption of 3DS 2.x solutions.
 
