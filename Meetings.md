@@ -5,4 +5,4 @@
 * Meet on irc.w3.org #wpwg-3ds
 
 # Past Meetings
-* [18 January 2018](https://www.w3.org/2018/01/18-wpwg-3ds-minutes), [11 January 2018](https://www.w3.org/2018/01/11-wpwg-3ds-minutes)
+* [1 February 2018](https://www.w3.org/2018/02/01-wpwg-3ds-minutes), [18 January 2018](https://www.w3.org/2018/01/18-wpwg-3ds-minutes), [11 January 2018](https://www.w3.org/2018/01/11-wpwg-3ds-minutes)
