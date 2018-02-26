@@ -1,3 +1,6 @@
+This page is for notes about 3DS2 flows with Payment Request API in mind. Questions? Ian Jacobs &lt;ij@w3.org&gt;.
+
+= Example Request for Token following Strong Authentication =
 <pre>
 const methodData = [{
   supportedMethods: ["tokenized-card"],
@@ -5,29 +8,13 @@ const methodData = [{
     supportedNetworks: ['mastercard','visa', 'amex', 'discover', 'jcb','unionpay'],
     supportedTypes: ['credit','debit'],
     keyProviderURL: 'https://pspKeyProvider.example/tokenizedCardPublicKey',
-    strongAuth: 3DS2
+    strongAuth: ['3DS2', 'WebAuthN'], //Means: require one of 3DS2 or Web Authentication
   }
 }];
 
-const details = {
-  displayItems: [
-    {
-      label: "Sub-total",
-      amount: { currency: "USD", value: "55.00" },
-    },
-    {
-      label: "Sales Tax",
-      amount: { currency: "USD", value: "5.00" },
-    },
-  ],
-  total: {
-    label: "Total due",
-    // The total is USD$65.00 here because we need to
-    // add shipping (below). The selected shipping
-    // costs USD$5.00.  
-    amount: { currency: "USD", value: "65.00" },
-  },
-};
+const details = { ...total, etc.... };
 
 new PaymentRequest(methodData, details);
 </pre>
+
+= 
