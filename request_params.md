@@ -1,6 +1,6 @@
 This page is for notes about 3DS2 flows with Payment Request API in mind. Questions? Ian Jacobs &lt;ij@w3.org&gt;.
 
-= Example Request for Token following Strong Authentication =
+# Example Request for Token following Strong Authentication 
 <pre>
 const methodData = [{
   supportedMethods: ["tokenized-card"],
