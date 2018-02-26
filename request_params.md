@@ -19,6 +19,22 @@ new PaymentRequest(methodData, details);
 
 # U2F Flow with third party payment app from issuing bank
 
-* User selects Web-based payment app from <code>mybank.com</code> (issuing bank).
+* User selects Web-based payment handler <code>mybank.com</code> (issuing bank).
 * Mybank.com uses [Web Authentication API](https://w3c.github.io/webauthn/) to authenticate the user.
-* Payment app returns [W3C tokenized card payment data](https://w3c.github.io/webpayments-methods-tokenization/index.html) in response, which includes issuer-generated cryptogram, part of subsequent authorization request.
+* Payment handler returns [W3C tokenized card payment data](https://w3c.github.io/webpayments-methods-tokenization/index.html), which includes issuer-generated cryptogram, part of subsequent authorization request.
+
+# 3DS2 Flow with third party payment app from issuing bank
+
+* User selects Web-based payment handler <code>mybank.com</code> (issuing bank).
+* Mybank.com initiates 3-D Secure 2 flow as Requestor. 
+  * Frictionless flow: no further user action required.
+  * Challenge flow: payment app authenticates the user with Web Authentication or other method.
+* Payment handler returns [W3C tokenized card payment data](https://w3c.github.io/webpayments-methods-tokenization/index.html) which includes issuer-generated cryptogram.
+
+# Notes and Questions
+
+* The point of this exercise is to show that very little might be required from a Web API perspective to support different strong authentication flows, including but not limited to 3-D Secure 2.
+* In the code example <code>strongAuth</code> is a simple mechanism for the merchant to request some form of strong authentication activity on the user side. Does that make sense? What values might be useful?
+* User authentication to the issuing bank while making a payment with the bank's app seems like a good fit from a user experience perspective.
+* The way 3-D Secure 2 is deployed today (on the merchant side) is that the user has no software installation obligation. There will be challenges in getting user adoption of payment handlers. That challenge might go down in the case of browser-as-payment-handler.
+* 3-D Secure 2 risk analysis involves some merchant data. What is the minimum amount of data that the merchant would have to send through the Payment Request API to enable the ACS to do the analysis? If the data is sensitive, could the merchant pass through a URL so that the ACS can request the data if needed? Because the merchant's origin is known to the payment handler, the URL could be matched against it for security. Or, if there are proprietary mechanisms for communication between parties, the merchant origin might suffice to establish the end point (thus no URL required).
