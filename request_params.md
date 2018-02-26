@@ -30,7 +30,7 @@ new PaymentRequest(methodData, details);
 * Mybank.com initiates 3-D Secure 2 flow as Requestor. 
   * Frictionless flow: no further user action required.
   * Challenge flow: payment app authenticates the user with Web Authentication or other method.
-* Payment handler returns [W3C tokenized card payment data](https://w3c.github.io/webpayments-methods-tokenization/index.html) which includes issuer-generated cryptogram.
+* Payment handler returns [W3C tokenized card payment data](https://w3c.github.io/webpayments-methods-tokenization/index.html) which includes issuer-generated cryptogram, part of subsequent authorization request.
 
 # Notes and Questions
 
