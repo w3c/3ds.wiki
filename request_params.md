@@ -5,6 +5,7 @@ const methodData = [{
     supportedNetworks: ['mastercard','visa', 'amex', 'discover', 'jcb','unionpay'],
     supportedTypes: ['credit','debit'],
     keyProviderURL: 'https://pspKeyProvider.example/tokenizedCardPublicKey',
+    strongAuth: 3DS2
   }
 }];
 
