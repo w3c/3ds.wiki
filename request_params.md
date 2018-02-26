@@ -34,6 +34,7 @@ new PaymentRequest(methodData, details);
 # Notes and Questions
 
 * The point of this exercise is to show that very little might be required from a Web API perspective to support different strong authentication flows, including but not limited to 3-D Secure 2.
+* Adam Solove indicated that merchants might not be comfortable passing data through a 3-D Secure server with whom they do not have an existing relationship. In this model, there is no 3-D Server; the issuer has the data it needs via the payment handler to do the risk analysis (or have its ACS do so).
 * In the code example <code>strongAuth</code> is a simple mechanism for the merchant to request some form of strong authentication activity on the user side. Does that make sense? What values might be useful?
 * User authentication to the issuing bank while making a payment with the bank's app seems like a good fit from a user experience perspective.
 * The way 3-D Secure 2 is deployed today (on the merchant side) is that the user has no software installation obligation. There will be challenges in getting user adoption of payment handlers. That challenge might go down in the case of browser-as-payment-handler.
