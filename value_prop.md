@@ -49,13 +49,11 @@ other hand, merchants do need to integrate custom code and specialized
 UX elements and this integration can be complex.
 
 Web technology has evolved since the original design of 3-D Secure 2.
-In light of growing interest in Payment Request API and Web
-Authentication API, this task force has convened to determine:
+In particular Payment Request API and Web Authentication API move some
+functionality traditionally offered through merchant Web pages into the user's domain, including their browser and other software. As a result, this task force has convened to determine whether this "move to the user side":
 
-* Whether new Web technologies can help achieve some of the
-goals of 3-D Secure 2 as specified, and
-* Whether modifications to future versions of 3-D Secure would make
-it easier to achieve objectives through these new Web technologies.
+* Can help achieve more easily or at lower cost some of the goals of 3-D Secure 2 as specified, and
+* Whether modifications to future versions of 3-D Secure would make it easier to achieve objectives in combination with these new Web technologies.
 
 In particular, the task force is exploring whether:
 
