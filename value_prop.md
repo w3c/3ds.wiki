@@ -8,8 +8,8 @@ Report](https://github.com/w3c/3ds/files/1867054/2016.04.12.Verizon.2016.Data.Se
 passwords. 
 
 International card networks (at EMVco), regulators (for example in
-Europe under PSD2 and in India), and other rulemaking bodies (such as
-[NIST (National Institute of Standards and Technology)](https://github.com/w3c/3ds/files/1867056/2017.06.NIST.SP.800-63-3.pdf)and the [PCI Security Standards Council](https://github.com/w3c/3ds/files/1867055/2017.02.PCI.Multi-Factor-Authentication-Guidance-v1.pdf))
+Europe under PSD2 and in India), and other rulemaking bodies (such as the
+[National Institute of Standards and Technology](https://github.com/w3c/3ds/files/1867056/2017.06.NIST.SP.800-63-3.pdf)and the [PCI Security Standards Council](https://github.com/w3c/3ds/files/1867055/2017.02.PCI.Multi-Factor-Authentication-Guidance-v1.pdf))
 have taken a keen interest in reducing fraud through multi-factor
 authentication. These parties also recognize that transaction approval
 rates drop off with additional friction in the user experience.
