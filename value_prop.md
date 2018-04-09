@@ -17,8 +17,8 @@ rates drop off with additional friction in the user experience.
 To address this balance, EMVCo designed 3-D Secure 2 to consist of two
 flows:
 
-* '''frictionless flow': risk assessment by the issing bank based on data about the transaction, merchant, and users's device; and
-* '''challenge flows:': strong customer authentication (SCA) by the issuing bank.
+* '''frictionless flow''': risk assessment by the issing bank based on data about the transaction, merchant, and users's device; and
+* '''challenge flows:''': strong customer authentication (SCA) by the issuing bank.
 
 When the risk assessment indicates confidence in the transition, the
 issuing bank can indicate that SCA is not required and that the bank
