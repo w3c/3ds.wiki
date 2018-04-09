@@ -28,13 +28,15 @@ SCA is required for additional confidence in the transaction.
 
 This design seeks to:
 
-* CNP-related fraud
+* Reduce CNP-related fraud
 * Increase transaction approval rates while minimizing friction in checkout flows.
 * Provide a way for relevant parties to comply with new Secure Customer Authentication mandates in Europe, India, Australia, Korea, Hong Kong and elsewhere.
 * Provide room for different ecosystem stakeholders to offer value-added services.
 * Allow flexibility in implementation. For example, because their compliance
 expectations differ, large and small merchants (and their payment
 service providers) may implement the flows differently.
+
+These benefits apply to all ecosystem stakeholders: consumers, merchants, payment service providers, issuing banks, and card networks.
 
 Note that in this design issuing banks manage the risk assessment and
 SCA, yet those actions occur while the user is interacting with the
