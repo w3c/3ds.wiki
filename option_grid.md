@@ -11,6 +11,8 @@ Deployment options:
 # Browser-centric ideas
 
 Goals:
+* Frictionless after one SCA
+# 3DS2 flow requirements
 * Don't fingerprint user device
 * Don't change liability landscape
 * Enable open source implementation
