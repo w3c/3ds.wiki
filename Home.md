@@ -1,4 +1,4 @@
-This is the home of the 3DS2 task force of the W3C Web Payments Working Group.
+This is the home of the 3DS2 task force of the W3C Web Payments Working Group see [meeting information](https://github.com/w3c/3ds/wiki/Meetings).
 
 **STATUS**: This is a draft. Questions? Ian Jacobs &lt;ij@w3.org&gt;.
 
