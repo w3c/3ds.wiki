@@ -1,7 +1,7 @@
 # Teleconference
 
-* WE ARE REVISITING THE MEETING TIME.
-* THIS WILL CHANGE: [Dial-up logistics](http://www.w3.org/2018/01/3ds-tf.ics) (login required to view the dial-up information)
+* Every other Wednesday from 11:00am-noon ET.
+* [Dial-up logistics](http://www.w3.org/2018/06/3ds-tf2.ics) (login required to view the dial-up information)
 * Meet on irc.w3.org #wpwg-3ds
 
 # Past Meetings
