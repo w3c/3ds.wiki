@@ -1,4 +1,6 @@
-This was the repo of the Card Payment Security Task Force (of the Web Payments WG) regarding 3-D Secure, which created the draft document [3-D Secure 2 with Payment Request API](https://w3c.github.io/3ds/index.html). Discussion has now moved to the [Card Payment Security Task Force](https://github.com/w3c/src/wiki).
+This was the repo of the Card Payment Security Task Force (of the Web Payments WG) regarding 3-D Secure, which created the draft document [3-D Secure 2 with Payment Request API](https://w3c.github.io/3ds/index.html). 
+
+In 2018, discussion [Card Payment Security Task Force](https://github.com/w3c/src/wiki).
 
 # Problem Statement
 
